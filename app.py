@@ -15,7 +15,7 @@ st.set_page_config(
 # --- CONFIGURATION ---
 BRAND_NAME = "ShortlistHQ"
 SUPPORT_EMAIL = "support.shortlisthq@gmail.com"
-PAYMENT_URL = "https://rzp.io/l/YOUR_LINK_HERE"  # Replace with your Razorpay Payment Page URL
+PAYMENT_URL = "https://rzp.io/rzp/IPt1ZuBH"  # Replace with your Razorpay Payment Page URL
 PRICE = "₹99"
 MODEL_ID = "gemini-2.5-flash"
 MAX_FREE_SCANS = 3
